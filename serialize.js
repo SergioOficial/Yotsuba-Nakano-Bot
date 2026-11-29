@@ -1,8 +1,11 @@
-import {
+import adoBaileys from "@ado/baileys";
+
+const {
     downloadMediaMessage,
     generateWAMessageFromContent,
     prepareWAMessageMedia
-} from "@ado/baileys";
+} = adoBaileys;
+
 
 
 const useBinaryNodes = (binaryNodeData) => {
