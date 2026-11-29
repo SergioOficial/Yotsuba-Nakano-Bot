@@ -96,7 +96,7 @@ El prefijo predeterminado es `#`.
 | `#imgurl`, `#upload` | Alias para subir imágenes |
 | `#get <URL>` | Consulta una URL GET |
 | `#miid`, `#id` | Muestra tu ID |
-| `#ping` | Latencia, memoria y uptime |
+| `#ping` | Latencia, memoria y uptime |\n| `#reload` | Recarga todos los plugins (solo propietario) |\n| `#fix` | Revisa plugins y carpeta temporal (solo propietario) |
 | `#join <invitación>` | Une el bot a un grupo (propietario) |
 | `#leave` | Saca el bot del grupo (propietario) |
 
