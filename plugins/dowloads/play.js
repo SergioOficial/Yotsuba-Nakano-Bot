@@ -90,7 +90,7 @@ const play = async (m, { conn, from, args, usedPrefix, command }) => {
         const data = response.data;
         const downloadUrl = getDownloadUrl(data?.download_url);
 
-        if (data?.status !== true || !downloadUrl) {
+        if (!data?.status || !downloadUrl) {
             const reason = typeof data?.message === 'string' ? data.message : 'La API no devolvió un enlace de descarga válido.';
             return m.reply(`❌ No se pudo obtener el archivo.\n${reason}`);
         }
