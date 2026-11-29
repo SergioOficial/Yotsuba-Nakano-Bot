@@ -26,7 +26,7 @@ global.pluginCategories = {};
 global.reloadPlugins = async () => {
     global.plugins = {};
     global.pluginCategories = {};
-    await global.reloadPlugins();
+    await loadPlugins();
     return Object.keys(global.plugins).length;
 };
 
