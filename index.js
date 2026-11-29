@@ -18,8 +18,8 @@ const {
 
 const makeWASocket = baileys.default;
 
-// Tu número fijo
-const PAIRING_NUMBER = "593989954417";
+// Configuración por entorno: nunca guardes números privados en el código.
+const PAIRING_NUMBER = (process.env.PAIRING_NUMBER || "").replace(/\D/g, "");
 
 global.plugins = {};
 global.pluginCategories = {};
