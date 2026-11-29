@@ -125,6 +125,7 @@ El cargador detecta el archivo y lo registra automáticamente. Si el proceso est
 |---|---:|---|
 | `PAIRING_NUMBER` | Para vincular por código | Número WhatsApp con código de país, sin `+` |
 | `AETHER_API_KEY` | Para descargas YouTube | Clave del servicio Aether |
+| `OWNER_NUMBER` | Recomendable | Número autorizado para `#fix` y `#reload` (sin `+`) |
 
 Las claves deben configurarse en el panel del hosting, nunca dentro del código ni en GitHub.
 
