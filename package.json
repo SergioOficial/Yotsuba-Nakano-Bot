@@ -1,18 +1,22 @@
 {
-  "name": "Komi-bot",
-  "version": "1.0.0",
-  "description": "Bot de WhatsApp con Baileys",
+  "name": "yotsuba-nakano-bot",
+  "version": "1.0.1",
+  "description": "Bot de WhatsApp con Baileys y plugins multimedia",
   "main": "index.js",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "check": "node --check index.js && node --check handler.js && node --check serialize.js && node --check config.js && node --check plugins/dowloads/pinterest.js && node --check plugins/dowloads/play.js && node --check plugins/dowloads/tourl.js && node --check plugins/owner/join.js && node --check plugins/owner/leave.js && node --check plugins/utils/get.js && node --check plugins/utils/menu.js && node --check plugins/utils/miid.js && node --check plugins/utils/ping.js"
   },
   "keywords": [
     "whatsapp",
     "baileys",
     "bot"
   ],
-  "author": "Allen Dev",
+  "author": "SergioOficial",
   "license": "MIT",
   "dependencies": {
     "@hapi/boom": "^10.0.1",
