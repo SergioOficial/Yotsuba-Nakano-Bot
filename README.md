@@ -96,7 +96,7 @@ El prefijo predeterminado es `#`.
 | `#imgurl`, `#upload` | Alias para subir imágenes |
 | `#get <URL>` | Consulta una URL GET |
 | `#miid`, `#id` | Muestra tu ID |
-| `#ping` | Latencia, memoria y uptime |
+| `#ping` | Latencia, memoria y uptime |\n| `#reload` | Recarga todos los plugins (solo propietario) |\n| `#fix` | Revisa plugins y carpeta temporal (solo propietario) |
 | `#join <invitación>` | Une el bot a un grupo (propietario) |
 | `#leave` | Saca el bot del grupo (propietario) |
 
@@ -125,6 +125,7 @@ El cargador detecta el archivo y lo registra automáticamente. Si el proceso est
 |---|---:|---|
 | `PAIRING_NUMBER` | Para vincular por código | Número WhatsApp con código de país, sin `+` |
 | `AETHER_API_KEY` | Para descargas YouTube | Clave del servicio Aether |
+| `OWNER_NUMBER` | Recomendable | Número autorizado para `#fix` y `#reload` (sin `+`) |
 
 Las claves deben configurarse en el panel del hosting, nunca dentro del código ni en GitHub.
 
