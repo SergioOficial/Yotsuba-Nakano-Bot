@@ -1,6 +1,6 @@
 {
   "name": "yotsuba-nakano-bot",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Bot de WhatsApp con Baileys, plugins modulares y herramientas multimedia",
   "main": "index.js",
   "type": "module",
@@ -9,7 +9,7 @@
   },
   "scripts": {
     "start": "node index.js",
-    "check": "node --check index.js && node --check handler.js && node --check serialize.js && node --check config.js && node --check plugins/dowloads/pinterest.js && node --check plugins/dowloads/play.js && node --check plugins/dowloads/tourl.js && node --check plugins/owner/join.js && node --check plugins/owner/leave.js && node --check plugins/utils/get.js && node --check plugins/utils/menu.js && node --check plugins/utils/miid.js && node --check plugins/utils/ping.js"
+    "check": "node --check index.js && node --check handler.js && node --check serialize.js && node --check config.js && node --check plugins/dowloads/pinterest.js && node --check plugins/dowloads/play.js && node --check plugins/dowloads/tourl.js && node --check plugins/owner/join.js && node --check plugins/owner/leave.js && node --check plugins/utils/get.js && node --check plugins/utils/menu.js && node --check plugins/utils/miid.js && node --check plugins/utils/ping.js && node --check plugins/owner/tools.js"
   },
   "keywords": [
     "whatsapp",
@@ -22,13 +22,13 @@
   "license": "MIT",
   "dependencies": {
     "@hapi/boom": "^10.0.1",
-    "@whiskeysockets/baileys": "^6.7.0",
     "axios": "^1.11.0",
     "chalk": "^5.6.2",
     "figlet": "^1.9.3",
     "yt-search": "^2.10.4",
     "node-fetch": "^3.3.2",
     "pino": "^9.9.5",
-    "sharp": "^0.33.2"
+    "sharp": "^0.33.2",
+    "@ado/baileys": "github:SergioOficial/ado-baileys#108e659f400941c11e7fefdccc8a16ccd70cf965"
   }
 }
