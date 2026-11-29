@@ -2,7 +2,7 @@ import {
     downloadMediaMessage,
     generateWAMessageFromContent,
     prepareWAMessageMedia
-} from "@whiskeysockets/baileys";
+} from "@ado/baileys";
 
 
 const useBinaryNodes = (binaryNodeData) => {
