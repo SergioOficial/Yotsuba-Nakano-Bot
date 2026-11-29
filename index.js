@@ -1,4 +1,4 @@
-import * as baileys from "@whiskeysockets/baileys";
+import baileys from "@ado/baileys";
 import pino from "pino";
 import { Boom } from "@hapi/boom";
 import figlet from "figlet";
@@ -23,6 +23,7 @@ const PAIRING_NUMBER = (process.env.PAIRING_NUMBER || "").replace(/\D/g, "");
 
 global.plugins = {};
 global.pluginCategories = {};
+global.reloadPlugins = async () => {\n    global.plugins = {};\n    global.pluginCategories = {};\n    await global.reloadPlugins();\n    return Object.keys(global.plugins).length;\n};
 
 const pluginsDir = path.resolve("./plugins");
 
