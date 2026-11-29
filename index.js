@@ -23,7 +23,12 @@ const PAIRING_NUMBER = (process.env.PAIRING_NUMBER || "").replace(/\D/g, "");
 
 global.plugins = {};
 global.pluginCategories = {};
-global.reloadPlugins = async () => {\n    global.plugins = {};\n    global.pluginCategories = {};\n    await global.reloadPlugins();\n    return Object.keys(global.plugins).length;\n};
+global.reloadPlugins = async () => {
+    global.plugins = {};
+    global.pluginCategories = {};
+    await global.reloadPlugins();
+    return Object.keys(global.plugins).length;
+};
 
 const pluginsDir = path.resolve("./plugins");
 
