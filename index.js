@@ -18,8 +18,8 @@ const {
 
 const makeWASocket = baileys.default;
 
-// Tu número fijo
-const PAIRING_NUMBER = "593989954417";
+// Configuración por entorno: nunca guardes números privados en el código.
+const PAIRING_NUMBER = (process.env.PAIRING_NUMBER || "").replace(/\D/g, "");
 
 global.plugins = {};
 global.pluginCategories = {};
@@ -151,7 +151,11 @@ async function startBot() {
   sock.ev.on("creds.update", saveCreds);
 
   // 2. DESPUÉS EL CÓDIGO CON SETTIMEOUT (Para simular la pausa que hacía el 'question')
-  if (!sock.authState.creds.registered) {
+  if (!sock.authState.creds.registered && !PAIRING_NUMBER) {
+    console.log(chalk.yellow("[CONFIG] Define PAIRING_NUMBER en las variables de entorno para generar el código de vinculación."));
+  }
+
+  if (!sock.authState.creds.registered && PAIRING_NUMBER) {
     console.log(chalk.cyan("\n[VINCULACIÓN WHATSAPP]"));
     
     setTimeout(async () => {
