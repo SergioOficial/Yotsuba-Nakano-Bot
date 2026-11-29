@@ -151,7 +151,11 @@ async function startBot() {
   sock.ev.on("creds.update", saveCreds);
 
   // 2. DESPUÉS EL CÓDIGO CON SETTIMEOUT (Para simular la pausa que hacía el 'question')
-  if (!sock.authState.creds.registered) {
+  if (!sock.authState.creds.registered && !PAIRING_NUMBER) {
+    console.log(chalk.yellow("[CONFIG] Define PAIRING_NUMBER en las variables de entorno para generar el código de vinculación."));
+  }
+
+  if (!sock.authState.creds.registered && PAIRING_NUMBER) {
     console.log(chalk.cyan("\n[VINCULACIÓN WHATSAPP]"));
     
     setTimeout(async () => {
