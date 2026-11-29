@@ -128,7 +128,7 @@ const menu = async (m, { usedPrefix }) => {
     const footer = config.botName;
 
     const imgUrl =
-        'https://yoru-box.onrender.com/1786211034776';
+        'https://raw.githubusercontent.com/SergioOficial/Yotsuba-Nakano-Bot/main/assets/yotsuba-banner.svg';
 
     // ==========================================
     // 📤 ENVIAR
