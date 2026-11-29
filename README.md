@@ -4,8 +4,6 @@
 
 **Bot de WhatsApp con Baileys, sistema de plugins y herramientas multimedia.**
 
-<img src="https://i.imgur.com/4M7IWwP.png" alt="Yotsuba Nakano" width="180" />
-
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Baileys](https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/WhiskeySockets/Baileys)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
@@ -46,6 +44,7 @@ Configura las variables de entorno antes de iniciar:
 
 ```bash
 export AETHER_API_KEY="TU_API_KEY"
+npm run check
 npm start
 ```
 
@@ -115,6 +114,9 @@ Edita `config.js` para personalizar el nombre del bot y el nombre mostrado del p
 Estos servicios son independientes del bot y pueden cambiar, limitar solicitudes o dejar de estar disponibles.
 
 ## 🛠️ Solución de problemas
+
+**Comprobar sintaxis antes de iniciar**
+- Ejecuta `npm run check` para validar la sintaxis de los archivos JavaScript.
 
 **No aparece el código de vinculación**
 - Comprueba que Node.js sea 20 o superior.
